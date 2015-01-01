@@ -15,4 +15,10 @@ The portfolio will present projects by order of date and category in order to te
 
 We want this portfolio to function well on desktop and mobile platforms. Scrolling will enable visitors to seamlessly navigate projects by chronological order.
 
+Other things to consider:
+-automatically ordering projects with featured ones first(to show recruiters your most impressive work)
+-look at tumblr's home page for inspiration for our homepage
+-what are we using to code it? Backbone?Angular?Bootstrap components?Node?
+
+
 Include template photo here: 
